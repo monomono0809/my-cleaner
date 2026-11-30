@@ -1,0 +1,12 @@
+# 배포 · 실행 부산물
+.vercel/
+node_modules/
+.env
+.env.*
+
+# 어디에도 올리지 않는다 — 정답과 실제 파일
+tools/
+.claude/
+*.csv
+*.xlsx
+!data/*.xlsx
